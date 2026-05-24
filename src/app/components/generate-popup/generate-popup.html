@@ -1,0 +1,17 @@
+<div class="popup-content">
+  <h2>Generate Carriers</h2>
+  <div class="form-group">
+    <label for="carriers">Number of Carriers:</label>
+    <input
+      id="carriers"
+      type="number"
+      [(ngModel)]="noOfCarriers"
+      min="1"
+      max="50"
+      class="input-field"
+    />
+  </div>
+  <div class="button-group">
+    <button (click)="onGenerate()" class="btn-primary">Generate</button>
+  </div>
+</div>
